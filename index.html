@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <form method="post" autocomplete="on">
+            <h1>Login</h1>
+
+            <div class="forn">
+                <label for="iemail">Email</label>
+
+                <input type="email" name="email" id="iemail" placeholder="exemplo@email.com" required autocomplete="email">
+            </div>
+
+            <div class="forn">
+                <label for="ipassword">Senha</label>
+
+                <input type="password" name="password" id="ipassword" required minlength="4" maxlength="10">
+            </div>
+
+            <div>   
+                <input id="ibtn-continuar" class="btn-continuar" type="button" value="Continuar">
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
